@@ -4,13 +4,13 @@
 
 ## 安装
 
-按 [腾讯云插件系统文档](https://cloud.tencent.com/document/product/1831/137027) 将本仓库作为插件目录加载：
+下载仓库根目录的 `workbuddy-lesson-plan-plugin.zip`，解压后按 [腾讯云插件系统文档](https://cloud.tencent.com/document/product/1831/137027) 加载解压得到的插件目录：
 
 ```text
 codebuddy --plugin-dir ./workbuddy-lesson-plan
 ```
 
-在 WorkBuddy/CodeBuddy 中调用 `/lesson-plan-from-schedule:write-lesson-plan 2026-11-25`，并上传教学计划。`dist/workbuddy-lesson-plan-skill.zip` 是含根目录 `SKILL.md` 的独立技能包，适用于支持上传技能 ZIP 的 WorkBuddy 客户端。生成脚本依赖 Python 3.10+ 与 `python-docx`，首次使用安装 `requirements.txt`。
+在 WorkBuddy/CodeBuddy 中调用 `/lesson-plan-from-schedule:write-lesson-plan 2026-11-25`，并上传教学计划。仓库根目录的 `workbuddy-lesson-plan-skill.zip` 是含根目录 `SKILL.md` 的独立技能包，适用于支持上传技能 ZIP 的 WorkBuddy 客户端。生成脚本依赖 Python 3.10+ 与 `python-docx`，首次使用安装 `requirements.txt`。
 
 ## 输出规则
 
